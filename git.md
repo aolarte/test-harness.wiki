@@ -1,0 +1,26 @@
+## Branch
+
+Create branch and checkout
+`git checkout -b my_branch origin/master` 
+
+## Rebase
+
+
+1. Fetch recent version `git fetch origin` 
+2. Rebase `git rebase origin/master` 
+3. Resolve conflicts
+4. Mark conflicts resolved `git add .` 
+5. Continue the rebase `git rebase --continue`
+6. Push to origin `git push origin my_branch --force`
+
+## Squash
+To squash interactively
+
+`git rebase -i HEAD~3`
+
+Where 3 is the number of most recent revisions that will be up for squashing
+
+## Submodules
+Init the submodule
+`git submodule update --init --recursive`
+
