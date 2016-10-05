@@ -1,4 +1,4 @@
-Welcome to the notebooks wiki!
+# Notebooks
 
 * [Build Tools](build-tools)
 * [Cassandra](cassandra)
