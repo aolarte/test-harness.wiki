@@ -4,3 +4,4 @@
 * [Cassandra](cassandra)
 * [Debugging](Debugging)
 * [Git](git)
+* [Shell](shell)
