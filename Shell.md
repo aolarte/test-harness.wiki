@@ -4,30 +4,46 @@
 
 Extract single file
 
-`tar -x ./filename/to/extract -f tarfile.tar`
+   tar -x ./filename/to/extract -f tarfile.tar
 
 ## DU - DISK USAGE
 
 To show all directories size including sub directories, type
 
-`du -h`
+    du -h
 
 To calculate the current directory size you are in (-s stand for summary)
 
-`du -sh`
+    du -sh
 
 To show all the 1 level sub directories size (which you are not interested at sub sub directories.)
 
-`du -sh *`
+    du -sh *
 
 To show the size of specific directory
 
-`du -sh /home`
+    du -sh /home
 
 To show the size of all sub directories of a specific directory
 
-`du -sh /home/*`
+    du -sh /home/*
 
 Find large files
 
-`find /wwwroot -type f -size +200000k -exec ls -lh {} \;`
+    find /wwwroot -type f -size +200000k -exec ls -lh {} \;
+
+## OpenSSL
+
+TEXT CONNECTION TO HTTPS
+
+    openssl s_client -connect mysite.com:443 -state
+
+
+
+### EXPORT FROM KEYTOOL TO SSL
+
+    keytool -importkeystore -srckeystore mystore.jks -destkeystore mystore.p12 \
+      -srcstoretype JKS -deststoretype PKCS12 -srcstorepass mysecret -deststorepass mysecret \
+      -srcalias myalias -destalias myalias -srckeypass mykeypass -destkeypass mykeypass -noprompt
+    openssl pkcs12 -in mystore.p12 -out mystore.pem -passin pass:mysecret -passout pass:mysecret
+    openssl pkcs12 -in mystore.p12 -out mystore.pem -passin pass:mysecret -nodes
