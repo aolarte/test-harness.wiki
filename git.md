@@ -1,7 +1,8 @@
 ## Branch
 
 Create branch and checkout
-`git checkout -b my_branch origin/master` 
+
+    git checkout -b my_branch origin/master
 
 ## Rebase
 
@@ -22,11 +23,12 @@ Show remotes
 ## Squash
 To squash interactively
 
-`git rebase -i HEAD~3`
+    git rebase -i HEAD~3
 
 Where 3 is the number of most recent revisions that will be up for squashing
 
 ## Submodules
 Init the submodule
-`git submodule update --init --recursive`
+
+    git submodule update --init --recursive
 
