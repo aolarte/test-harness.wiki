@@ -13,6 +13,12 @@ Create branch and checkout
 5. Continue the rebase `git rebase --continue`
 6. Push to origin `git push origin my_branch --force`
 
+## Remotes
+
+Show remotes
+
+    git remote -v
+
 ## Squash
 To squash interactively
 
