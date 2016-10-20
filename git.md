@@ -1,3 +1,10 @@
+## Amend
+
+    git commit --amend
+    git push origin my_branch --force
+
+If the commit that is amended has already been pushed, then `--force` is needed when pushing.
+
 ## Branch
 
 Create branch and checkout
