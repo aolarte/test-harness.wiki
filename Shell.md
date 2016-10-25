@@ -31,6 +31,16 @@ Find large files
 
     find /wwwroot -type f -size +200000k -exec ls -lh {} \;
 
+## Networking
+
+### DNS
+
+Use a particular name server:
+
+`dig @192.168.1.1 www.yahoo.com`
+
+`nslookup www.yahoo.com - 192.168.1.1`
+
 ## OpenSSL
 
 ### TEST CONNECTION TO HTTPS
