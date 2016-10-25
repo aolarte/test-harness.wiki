@@ -33,15 +33,23 @@ Find large files
 
 ## OpenSSL
 
-TEST CONNECTION TO HTTPS
+### TEST CONNECTION TO HTTPS
 
     openssl s_client -connect mysite.com:443 -state
 
-EXPORT FROM KEYTOOL TO SSL
+### EXPORT FROM KEYTOOL TO SSL
 
-    keytool -importkeystore -srckeystore mystore.jks -destkeystore mystore.p12 \
-      -srcstoretype JKS -deststoretype PKCS12 -srcstorepass mysecret -deststorepass mysecret \
-      -srcalias myalias -destalias myalias -srckeypass mykeypass -destkeypass mykeypass -noprompt
+    keytool -importkeystore 
+      -srckeystore mystore.jks -destkeystore mystore.p12 \
+      -srcstoretype JKS \
+      -deststoretype PKCS12 \
+      -srcstorepass mysecret \
+      -deststorepass mysecret \
+      -srcalias myalias \
+      -destalias myalias \
+      -srckeypass mykeypass \
+      -destkeypass mykeypass \
+      -noprompt
     openssl pkcs12 -in mystore.p12 -out mystore.pem -passin pass:mysecret -passout pass:mysecret
     openssl pkcs12 -in mystore.p12 -out mystore.pem -passin pass:mysecret -nodes
 
@@ -49,5 +57,5 @@ EXPORT FROM KEYTOOL TO SSL
 
 Extract single file
 
-   tar -x ./filename/to/extract -f tarfile.tar
+    tar -x ./filename/to/extract -f tarfile.tar
 
