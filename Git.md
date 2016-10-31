@@ -11,6 +11,13 @@ Create branch and checkout
 
     git checkout -b my_branch origin/master
 
+## Checkout 
+
+Checkout file from a different branch
+
+    git checkout master -- my.file
+ 
+
 ## Rebase
 
 
