@@ -9,3 +9,7 @@
 `apply plugin: 'maven-publish'`
 
 `gradle publishToMavenLocal`
+
+## Import dependency from file
+
+`compile files('path.jar')`
