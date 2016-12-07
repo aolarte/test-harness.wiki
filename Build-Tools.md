@@ -1,5 +1,8 @@
 # Gradle
 
+## Dependency tree
+
+`gradle -q dependencies sub-module:dependencies`
 
 ## Force dependency refresh
 `gradle build --refresh-dependencies`
