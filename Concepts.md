@@ -1,4 +1,4 @@
-# Database
+# Database (Relational)
 
 ## PK vs Index
 
