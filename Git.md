@@ -34,6 +34,10 @@ Show remotes
 
     git remote -v
 
+Change remotes
+
+    git remote set-url origin https://github.com/USERNAME/OTHERREPOSITORY.git
+
 ## Squash
 To squash interactively
 
