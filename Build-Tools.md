@@ -16,3 +16,10 @@
 ## Import dependency from file
 
 `compile files('path.jar')`
+
+# Maven
+
+## Install jar locally
+
+    mvn install:install-file -Dfile=<path-to-file> -DgroupId=<group-id> \
+    -DartifactId=<artifact-id> -Dversion=<version> -Dpackaging=<packaging>
