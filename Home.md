@@ -11,6 +11,10 @@
 * [Debugging](Debugging)
 * [Git](git)
 
+## Java
+
+* [Language Basics](java-language-basics)
+
 ## Sysadmin
 
 * [AWS](AWS)
