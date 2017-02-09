@@ -11,6 +11,15 @@
 * **Pessimistic locking** Explicit locking the database record while the transaction is running
 * **Optimistic locking** At transaction start, take note of the version number (o timestamp or hash) or the record. Before updating, ensure that the row hasn't changed. If it has, abort the transaction.
 
+# Database (NoSQL)
+
+|Type |  Description | Examples |
+|-----|--------------|----------|
+|Key-Value Store | Has a Big Hash Table of keys & values| Riak, Amazon S3 (Dynamo), BerkleyDB |
+|Document-based Store | Stores documents made up of tagged elements | CouchDB, MongoDB |
+|Column-based Store | Each storage block contains data from only one column | HBase, Cassandra|
+|Graph-based | A network database that uses edges and nodes to represent and store data | Neo4J|
+
 # REST
 
 ## Characteristics of REST
