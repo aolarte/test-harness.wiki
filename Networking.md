@@ -18,6 +18,13 @@
 <tr>                                                            <td>Physical</td> <td>1</td> </tr>
 </table>
 
+|Layer | Addressing | Device | 
+|------|------------|--------|
+| 4    | TCP        | Layer 4 / Session Switch |
+| 3    | IP         | Router / Layer 3 Switch |
+| 2    | MAC        | Switch |
+| 1    | N/A        | Hub    |
+
 ## Handshake
 
 Only for TCP, since UDP is connectionless.
