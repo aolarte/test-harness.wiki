@@ -3,7 +3,7 @@
 ## General
 
 * [Concepts](Concepts)
-* [Data Structures and Algorithms](Data-Structures-Algorithms)
+* [Data Structures and Algorithms](Data-Structures-and-Algorithms)
 * [Networking](Networking)
 
 ## Devtools
