@@ -13,6 +13,10 @@
 * [Debugging](Debugging)
 * [Git](git)
 
+## Math
+
+* [Probability](Probability)
+
 ## Java
 
 * [Language Basics](java-language-basics)
