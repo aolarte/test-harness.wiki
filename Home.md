@@ -15,7 +15,7 @@
 
 ## Math
 
-* [Probability](Probability)
+* [Probabilities](Probabilities)
 
 ## Java
 
