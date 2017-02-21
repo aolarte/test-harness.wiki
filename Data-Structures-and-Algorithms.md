@@ -15,3 +15,9 @@
 |Bubble sort |Bubble      |        |     |
 |Shellsort   |Bubble      |        |     |
 |Comb sort   |Bubble      |        |     |
+
+
+## Locking
+
+* **Mutex** Provides mutual exclusion, either producer or consumer can have the key (mutex).
+* **Semaphore** A generalized mutex, signaling mechanism.
