@@ -11,7 +11,7 @@
 <tr>                        <td>Presentation</td> <td>6</td> </tr>
 <tr>                        <td>Session</td> <td>5</td> </tr>
 
-<tr> <td >2</td> <td >TCP (host-host)</td> <td>Transport</td> <td>4</td> </tr>
+<tr> <td >3</td> <td >TCP (host-host)</td> <td>Transport</td> <td>4</td> </tr>
 <tr> <td >2</td> <td >IP</td> <td>Network</td> <td>3</td> </tr>
 
 <tr> <td rowspan="2">1</td> <td rowspan="2">Network Access</td> <td>Data Link</td> <td>2</td> </tr>
