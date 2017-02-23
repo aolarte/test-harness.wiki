@@ -8,7 +8,7 @@
 
 ## Locking
 
-* **Pessimistic locking** Explicit locking the database record while the transaction is running
+* **Pessimistic locking** Explicit locking the database record while the transaction is running. Causes **contention**.
 * **Optimistic locking** At transaction start, take note of the version number (o timestamp or hash) or the record. Before updating, ensure that the row hasn't changed. If it has, abort the transaction.
 
 # Database (NoSQL)
