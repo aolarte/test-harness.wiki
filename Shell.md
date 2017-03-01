@@ -33,6 +33,11 @@ Find large files
 
 ## Networking
 
+### netstat
+
+Show open ports
+`netstat -nap | grep LISTEN`
+
 ### DNS
 
 Use a particular name server:
