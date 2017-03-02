@@ -130,3 +130,21 @@ After **ServerHelloDone**, server will request credentials:
     4. **Session ID: confirming resuming handshake, empty if session won't be resumed**
 6. Client's **ChangeCipherSpec**: indicates further traffic will be authenticated / encrypted  
 7. Server's **ChangeCipherSpec**: indicates further traffic will be authenticated / encrypted 
+
+### SSL Certificate chain validation
+
+| Field                        |           | Parent Field                 |
+|------------------------------|-----------|------------------------------|
+| Subject Distinguished Name   |           |                              |
+| Subject Public Key           |           |                              |
+| Subject Public Key Algorithm |           |                              |
+| Attributes                   |           |                              |
+| Issuer Distinguished Name    | matches   | Subject Distinguished Name   |
+| Signature                    | generates | Subject Public Key           |
+| Issuer Public Key Algorithm  | matches   | Subject Public Key Algorithm |
+
+A **ROOT** certificate is signed by itself:
+
+* Subject Distinguished Name = Issuer Distinguished Name
+* Signature ≈ Subject Public Key           
+* Subject Public Key Algorithm = Subject Public Key Algorithm
