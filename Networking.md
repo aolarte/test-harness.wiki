@@ -76,3 +76,31 @@ Initial Sequence Number (ISN)
 * Exterior gateway protocols
     * **Border Gateway Protocol (BGP)**
     * **Exterior Gateway Protocol (EGP)** *Obsolete*
+
+## SSL / TLS
+
+### Basic TLS handshake
+
+1. **ClientHello** 
+    1. Highest TLS protocol version
+    2. A random number
+    3. List of suggested CipherSuite/compression methods
+    4. Session ID (optional, for resumed handshake)
+2. **ServerHello**
+    1. TLS protocol version to use
+    2. A random number
+    3. CipherSuite and compression method to use
+    4. Session ID (optional, confirming resuming handshake)
+3. **Certificate** or **ServerKeyExchange***
+    1. Depends on cipher suite
+4. **ServerHelloDone**
+    1. Server indicating it is done with handshake negotiation
+5. **ClientKeyExchange** 
+    1. May contain a PreMasterSecret (encrypted with server's public key), public key, or nothing
+6. Client's **ChangeCipherSpec**: indicates further traffic will be authenticated / encrypted
+    1. Client sends **Finished** message, containing a hash and MAC
+    2. Server will attempt to decrypt **Finished** message
+7. Server's **ChangeCipherSpec**: indicates further traffic will be authenticated / encrypted    
+    1. Server sends **Finished** message, containing a hash and MAC
+    2. Client will attempt to decrypt **Finished** message
+8. Handshake is complete and the application protocol is enabled, with content type of 23
