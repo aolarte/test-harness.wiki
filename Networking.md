@@ -104,3 +104,29 @@ Initial Sequence Number (ISN)
     1. Server sends **Finished** message, containing a hash and MAC
     2. Client will attempt to decrypt **Finished** message
 8. Handshake is complete and the application protocol is enabled, with content type of 23
+
+### Client-authenticated TLS handshake
+
+After **ServerHelloDone**, server will request credentials:
+
+1. Server sends **CertificateRequest** message
+2. Client sends **Certificate** message
+3. Client sends a **ClientKeyExchange** message
+    1. May contain a PreMasterSecret (encrypted with server's public key), public key, or nothing
+4. Client sends a **CertificateVerify** message
+    1. Signature of previous handshake messages using the client's certificate's private key
+
+### Resumed TLS handshake
+
+1. **ClientHello** 
+    1. Highest TLS protocol version
+    2. A random number
+    3. List of suggested CipherSuite/compression methods
+    4. **Session ID: requesting session resume** 
+2. **ServerHello**
+    1. TLS protocol version to use
+    2. A random number
+    3. CipherSuite and compression method to use
+    4. **Session ID: confirming resuming handshake, empty if session won't be resumed**
+6. Client's **ChangeCipherSpec**: indicates further traffic will be authenticated / encrypted  
+7. Server's **ChangeCipherSpec**: indicates further traffic will be authenticated / encrypted 
