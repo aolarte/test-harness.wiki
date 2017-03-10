@@ -10,6 +10,8 @@
 |ConcurrentHashMap                | Yes          | No       | Less contention than Hashtable
 |Collections.synchronizedMap(map) | Yes          | Depends  | Wraps non thread-safe collection. Synchronizes all methods  
 
+# Garbage Collection
+
 ## References
 
 * Strong reference: Normal reference between objects.
