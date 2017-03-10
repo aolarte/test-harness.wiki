@@ -19,7 +19,10 @@
 
 ## GC roots
 
-1. Local variables are kept alive by the stack of a thread.
-2. Active Java threads. This is especially important for thread local variables.
-3. Static field of the loaded classes.
-4. JNI References (the JVM does not know if it is being referenced by the native code or not).
+1. Classes loaded by system class loader. 
+2. Local variables are kept alive by the stack of a thread.
+3. Active Java threads. This is especially important for thread local variables.
+4. Static field of the loaded classes.
+5. JNI References (the JVM does not know if it is being referenced by the native code or not).
+6. Monitors used for synchronization.
+7. Internal object held by JVM (implementation dependent).
