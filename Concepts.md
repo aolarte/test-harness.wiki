@@ -15,11 +15,11 @@
 
 ## Normalization Forms
 
-**First** The domain of each attribute contains only atomic values, and the value of each attribute contains only a single value from that domain.
-**Second** No non-prime attribute in the table is functionally dependent on a proper subset of any candidate key.
-**Third** Every non-prime attribute is non-transitively dependent on every candidate key in the table. The attributes that do not contribute to the description of the primary key are removed from the table. In other words, no transitive dependency is allowed.
-**Fourth** Every non-trivial multivalued dependency in the table is a dependency on a superkey.
-**Fifth** Every non-trivial join dependency in the table is implied by the superkeys of the table.
+1. **First** The domain of each attribute contains only atomic values, and the value of each attribute contains only a single value from that domain.
+1. **Second** No non-prime attribute in the table is functionally dependent on a proper subset of any candidate key.
+1. **Third** Every non-prime attribute is non-transitively dependent on every candidate key in the table. The attributes that do not contribute to the description of the primary key are removed from the table. In other words, no transitive dependency is allowed.
+1. **Fourth** Every non-trivial multivalued dependency in the table is a dependency on a superkey.
+1. **Fifth** Every non-trivial join dependency in the table is implied by the superkeys of the table.
 
 # Database (NoSQL)
 
