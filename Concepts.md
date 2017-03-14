@@ -1,5 +1,11 @@
 # Database (Relational)
 
+## Cardinality 
+
+* one-to-one
+* one-to-many (whose reversal is many-to-one) 
+* many-to-many
+
 ## PK vs Index
 
 * There can only be one PK, but zero, one, or multiple indexes
