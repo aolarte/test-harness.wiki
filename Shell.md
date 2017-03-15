@@ -68,6 +68,12 @@ Use a particular name server:
     openssl pkcs12 -in mystore.p12 -out mystore.pem -passin pass:mysecret -passout pass:mysecret
     openssl pkcs12 -in mystore.p12 -out mystore.pem -passin pass:mysecret -nodes
 
+## Pipes
+
+    mkfifo my_pipe
+    cat < my_pipe > file.out
+    echo "xxx" > my_pipe
+
 ## TAR 
 
 Extract single file
