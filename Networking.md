@@ -75,7 +75,7 @@ Initial Sequence Number (ISN)
 
 * Interior gateway protocols
     * **Open Shortest Path First (OSPF)** A link-state routing protocol. Each router calculates its own map. Transmit neighbor information.  Layer 3 protocol that runs on top of IP (protocol type 83).
-    * **Routing Information Protocol (RIP)** Uses hop count as a routing metric (Distance-vector)
+    * **Routing Information Protocol (RIP)** Uses hop count as a routing metric (Distance-vector). Uses UDP at port 520.
     * **Intermediate System to Intermediate System (IS-IS)** Similar to OSPF. Layer 2 protocol, does not use IP. 
     * **Enhanced Interior Gateway Routing Protocol (EIGRP)** Uses partial updates triggered by changes in topology.
     * **Interior Gateway Routing Protocol (IGRP)**  *Obsolete*
