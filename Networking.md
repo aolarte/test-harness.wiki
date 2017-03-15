@@ -2,6 +2,12 @@
 
 # TCP/IP 
 
+* Version 4 bits
+* Source / Destination (IPv4) 4 bytes
+* Source / Destination (IPv6) 16 bytes
+* Protocol (IPv4) / Next Header (IPv6)  1 byte 
+* Port (Source / Destination) 2 bytes
+
 ## Layers
 
 <table>
