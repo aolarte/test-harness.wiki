@@ -23,3 +23,9 @@
 
     mvn install:install-file -Dfile=<path-to-file> -DgroupId=<group-id> \
     -DartifactId=<artifact-id> -Dversion=<version> -Dpackaging=<packaging>
+
+## Wrapper
+
+    mvn -N io.takari:maven:wrapper
+
+Source https://github.com/takari/maven-wrapper
