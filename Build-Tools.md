@@ -7,6 +7,12 @@
 ## Force dependency refresh
 `gradle build --refresh-dependencies`
 
+Changing dependencies, `-SNAPSHOT` or `changing = true`, will be refreshed every 24 hours by default. To change this:
+
+    configurations.all {
+        resolutionStrategy.cacheChangingModulesFor 0, 'seconds'
+    }
+
 ## Publish to Maven Local repo
 
 `apply plugin: 'maven-publish'`
