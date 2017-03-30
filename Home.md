@@ -20,6 +20,7 @@
 ## Java
 
 * [Language Basics](java-language-basics)
+* [Debugging Tools](java-debugging-tools)
 
 ## Sysadmin
 
