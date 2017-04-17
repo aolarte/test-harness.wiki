@@ -17,6 +17,12 @@ Checkout file from a different branch
 
     git checkout master -- my.file
  
+## Merge
+
+Merge from `master` into `feature1`
+
+    git checkout feature1
+    git merge master 
 
 ## Rebase
 
