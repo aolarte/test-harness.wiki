@@ -44,6 +44,11 @@ Change remotes
 
     git remote set-url origin https://github.com/USERNAME/OTHERREPOSITORY.git
 
+## Revert commit
+Revert the last commit
+
+    git reset HEAD~
+
 ## Squash
 To squash interactively
 
