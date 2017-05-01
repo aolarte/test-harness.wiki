@@ -21,6 +21,7 @@
 
 * [Language Basics](java-language-basics)
 * [Debugging Tools](java-debugging-tools)
+* [Java Specs](java-specs)
 
 ## Sysadmin
 
