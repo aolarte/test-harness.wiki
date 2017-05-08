@@ -5,7 +5,7 @@ Post JSON
     curl -i -X POST -H 'content-type: application/json' -d '{"VALUE": "key"}' http://localhost:8080/endpoint
 
 
-## DU - DISK USAGE
+## Disk Usage - du
 
 To show all directories size including sub directories, type
 
@@ -73,6 +73,10 @@ Use a particular name server:
     mkfifo my_pipe
     cat < my_pipe > file.out
     echo "xxx" > my_pipe
+
+## SSH
+
+  ssh host -L 91521:destintaion:1521
 
 ## TAR 
 
