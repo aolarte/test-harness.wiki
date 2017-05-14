@@ -61,3 +61,8 @@ Init the submodule
 
     git submodule update --init --recursive
 
+## Update from upstream
+
+    git remote add upstream https://github.com/remote/remote.git
+    git fetch upstream
+    git rebase upstream/master
