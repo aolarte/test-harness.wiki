@@ -33,6 +33,20 @@ Find large files
 
 ## Networking
 
+### netcat
+
+Forward privileged port
+
+Linux:
+
+    mkfifo fifo
+    nc -l -p 80 <fifo | nc localhost 4000 >fifo
+
+Mac:
+
+    mkfifo fifo
+    nc -l 80 <fifo | nc localhost 4000 >fifo
+
 ### netstat
 
 Show open ports
