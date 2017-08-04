@@ -23,6 +23,11 @@ Changing dependencies, `-SNAPSHOT` or `changing = true`, will be refreshed every
 
 `compile files('path.jar')`
 
+## Running arbitrary commands
+
+Using ```commandLine``` will search the path.
+Using ```executable``` will NOT search the path.
+
 # Maven
 
 ## Install jar locally
