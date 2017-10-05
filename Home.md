@@ -35,6 +35,7 @@
 
 * [AWS](AWS)
 * [Docker](Docker)
+* [GCP](GCP)
 * [RabbitMQ](RabbitMQ)
 * [Shell](shell)
 
