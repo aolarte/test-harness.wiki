@@ -14,7 +14,7 @@
 
 Results:
 
-* CentOS and RHEL: /var/log/messages
-* Debian: /var/log/daemon.log
-* Ubuntu 14.04, 16.04, and 16.10: /var/log/syslog
-* SLES 11 and 12: /var/log/messages
+* CentOS and RHEL: `/var/log/messages`
+* Debian: `/var/log/daemon.log`
+* Ubuntu 14.04, 16.04, and 16.10: `/var/log/syslog`
+* SLES 11 and 12: `/var/log/messages`
