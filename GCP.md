@@ -19,7 +19,7 @@ Results:
 * Ubuntu 14.04, 16.04, and 16.10: `/var/log/syslog`
 * SLES 11 and 12: `/var/log/messages`
 
-#GCS
+# GCS
 
 **Delete a bucket**
 
