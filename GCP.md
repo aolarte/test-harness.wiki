@@ -19,6 +19,14 @@ Results:
 * Ubuntu 14.04, 16.04, and 16.10: `/var/log/syslog`
 * SLES 11 and 12: `/var/log/messages`
 
+## Backend Services
+
+To list backend services, use `--uri` which will show if it's global or regional. Without it the output is confusing since it shows the zone of the backends. 
+
+   gcloud compute backend-services list --uri
+
+
+
 # GCS
 
 **Delete a bucket**
@@ -26,3 +34,5 @@ Results:
 If empty (safer): `gsutil rb gs://bucket` 
 
 If NOT empty: `gsutil rm -r gs://bucket`
+
+
