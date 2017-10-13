@@ -4,6 +4,10 @@ Post JSON
 
     curl -i -X POST -H 'content-type: application/json' -d '{"VALUE": "key"}' http://localhost:8080/endpoint
 
+Hit a particular IP
+
+    curl -O --resolve myapi.com:443:10.10.10.10 -vv https://myapi.com/myfile.tar.gz 
+
 
 ## Disk Usage - du
 
