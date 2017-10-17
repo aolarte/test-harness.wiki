@@ -2,6 +2,14 @@
 
     docker exec -i -t container-name /bin/bash
 
+## Log monitoring
+
+    docker logs container-name
+
+**Follow**
+
+    docker logs -f container-name
+
 ## Map volumes from host
 
 Windows:
