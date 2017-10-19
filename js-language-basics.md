@@ -1,4 +1,4 @@
-## Changing modifying immutable objects
+## Modifying immutable objects
 
 **Useful in React/Redux**
 
