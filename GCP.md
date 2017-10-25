@@ -19,6 +19,16 @@ Results:
 * Ubuntu 14.04, 16.04, and 16.10: `/var/log/syslog`
 * SLES 11 and 12: `/var/log/messages`
 
+### Metadata
+
+Query metadata:
+
+    curl "http://metadata.google.internal/computeMetadata/v1/instance/attributes/key-name"  -H "Metadata-Flavor: Google"
+
+Assign the result to a variable:
+
+    METADATA_VALUE=`curl -s "http://metadata.google.internal/computeMetadata/v1/instance/attributes/key-name"  -H "Metadata-Flavor: Google"`
+
 ## Backend Services
 
 To list backend services, use `--uri` which will show if it's global or regional. Without it the output is confusing since it shows the zone of the backends. 
