@@ -35,4 +35,10 @@ If empty (safer): `gsutil rb gs://bucket`
 
 If NOT empty: `gsutil rm -r gs://bucket`
 
+# REST
 
+Run a request using `curl`:
+
+    curl -XPOST -T request.json \
+      -H"Authorization: Bearer $(gcloud config config-helper --format='value(credential.access_token)')" \
+      https://cloudbuild.googleapis.com/v1/projects/$YOUR_PROJECT_ID/triggers
