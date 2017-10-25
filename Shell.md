@@ -16,9 +16,13 @@
 
 ## Curl
 
-Post JSON
+Post JSON (inline)
 
     curl -i -X POST -H 'content-type: application/json' -d '{"VALUE": "key"}' http://localhost:8080/endpoint
+
+Post JSON (file)
+
+    curl -i -X POST -H 'content-type: application/json' -T request.json http://localhost:8080/endpoint
 
 Hit a particular IP
 
