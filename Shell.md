@@ -1,3 +1,19 @@
+## Bash
+
+### Multi line variables
+
+    read -r -d '' MY_VAR << EOM
+    Line 1
+    Line 2
+    Line x
+    EOM
+
+### Pipes
+
+    mkfifo my_pipe
+    cat < my_pipe > file.out
+    echo "xxx" > my_pipe
+
 ## Curl
 
 Post JSON
@@ -85,12 +101,6 @@ Use a particular name server:
       -noprompt
     openssl pkcs12 -in mystore.p12 -out mystore.pem -passin pass:mysecret -passout pass:mysecret
     openssl pkcs12 -in mystore.p12 -out mystore.pem -passin pass:mysecret -nodes
-
-## Pipes
-
-    mkfifo my_pipe
-    cat < my_pipe > file.out
-    echo "xxx" > my_pipe
 
 ## SSH
 
