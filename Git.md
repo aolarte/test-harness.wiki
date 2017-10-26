@@ -17,6 +17,13 @@ Checkout file from a different branch
 
     git checkout master -- my.file
  
+## Fork a repo
+
+    git remote add upstream https://github.com/remote/remote.git
+    git fetch upstream
+    git merge upstream/master
+    git push origin master
+
 ## Merge
 
 Merge from `master` into `feature1`
