@@ -28,7 +28,7 @@
 
 ## JavaScript
 
-* [Language Basics](js-language-basics)
+* [Language Basics](javascript-language-basics)
 * [Node.js](node)
 * [React](react)
 
