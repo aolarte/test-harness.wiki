@@ -21,6 +21,8 @@ Results:
 
 ### Metadata
 
+**Instance**
+
 Query metadata:
 
     curl "http://metadata.google.internal/computeMetadata/v1/instance/attributes/key-name"  -H "Metadata-Flavor: Google"
@@ -28,6 +30,12 @@ Query metadata:
 Assign the result to a variable:
 
     METADATA_VALUE=`curl -s "http://metadata.google.internal/computeMetadata/v1/instance/attributes/key-name"  -H "Metadata-Flavor: Google"`
+
+**Project**
+
+    gcloud compute project-info add-metadata --metadata key=value
+
+    gcloud compute project-info describe --format='value(commonInstanceMetadata.items.key)'
 
 ## Backend Services
 
