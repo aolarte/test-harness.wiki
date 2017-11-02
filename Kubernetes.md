@@ -10,3 +10,31 @@
 To get credentials for `kubectl` to work
 
     gcloud container clusters get-credentials example-cluster
+
+## Load Balancer
+
+Create a simple load balancer
+    
+    cat > rc.yaml <<- EOM
+    apiVersion: v1
+    kind: ReplicationController
+    metadata:
+      name: nginx
+    spec:
+      replicas: 3
+      selector:
+        app: nginx
+      template:
+        metadata:
+          name: nginx
+          labels:
+            app: nginx
+        spec:
+          containers:
+          - name: nginx
+            image: nginx
+            ports:
+            - containerPort: 80
+    EOM
+    kubectl create -f ./rc.yaml
+    kubectl expose rc nginx --port=80 --target-port=80  --name=nginx-lb --type=LoadBalancer
