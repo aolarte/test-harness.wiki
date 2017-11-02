@@ -38,3 +38,7 @@ Create a simple load balancer
     EOM
     kubectl create -f ./rc.yaml
     kubectl expose rc nginx --port=80 --target-port=80  --name=nginx-lb --type=LoadBalancer
+
+To delete it:
+
+    kubectl delete service nginx-lb
