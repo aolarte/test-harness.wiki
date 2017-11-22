@@ -32,6 +32,10 @@
 * [Node.js](node)
 * [React](react)
 
+## Python
+
+* [Language Basics](python-language-basics)
+
 ## Sysadmin
 
 * [AWS](AWS)
