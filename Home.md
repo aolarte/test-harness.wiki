@@ -35,6 +35,7 @@
 ## Python
 
 * [Language Basics](python-language-basics)
+* [Data Tools](python-data-tools)
 
 ## Sysadmin
 
