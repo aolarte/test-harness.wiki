@@ -14,6 +14,14 @@
     cat < my_pipe > file.out
     echo "xxx" > my_pipe
 
+### Paste
+
+#### Multiple lines to a single line
+
+Where `-d` is the separator:
+
+    find * | grep "\.java" | paste -d" "  -s -
+
 ## Curl
 
 Post JSON (inline)
