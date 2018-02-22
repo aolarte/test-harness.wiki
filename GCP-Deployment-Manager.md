@@ -2,15 +2,15 @@
 
 **Deploy**
 
-    gcloud deployment-manager deployments create name --config x.jinja
+    gcloud deployment-manager deployments create NAME --config X.yaml
 
 **Deploy dry run**
 
-    gcloud deployment-manager deployments create name --config x.jinja --preview
+    gcloud deployment-manager deployments create NAME --config X.yaml --preview
 
 **Delete deployment**
 
-    gcloud deployment-manager deployments delete name
+    gcloud deployment-manager deployments delete NAME
 
 
 
