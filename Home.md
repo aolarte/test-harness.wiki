@@ -43,6 +43,7 @@
 * [AWS](AWS)
 * [Docker](Docker)
 * [GCP](GCP)
+* [GCP Deployment Manager](GCP-Deployment-Manager)
 * [Kubernetes](Kubernetes)
 * [RabbitMQ](RabbitMQ)
 * [Shell](shell)
