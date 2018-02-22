@@ -14,6 +14,6 @@
 
 # Environment variables
 
-    {% set PROJECT_NUMBER = properties["project_number"] %}
+    {% set PROJECT_NUMBER = env["project_number"] %}
 
 [List of variables](https://cloud.google.com/deployment-manager/docs/configuration/templates/use-environment-variables)
