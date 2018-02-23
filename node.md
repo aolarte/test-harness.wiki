@@ -19,6 +19,14 @@ Reference script from `package.json`:
 
     {
       "scripts": {
-        "standard": "standard --fix"
+        "code-format": "standard"
       }
     }
+
+Running script:
+
+    npm run code-format
+
+Running script with parameter:
+
+    npm run code-format -- --fix
