@@ -26,8 +26,13 @@ Windows:
 
 ### Testing port forwarding
 
-    docker run -d -p 8091:80 nginx
+    docker run -d -p 8091:80 --name nginx-test nginx
     curl http://localhost:8091
+
+To clean up
+
+    docker stop nginx-test
+    docker stop nginx-test
 
 ## Run full Ubuntu
 
