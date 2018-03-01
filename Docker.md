@@ -2,6 +2,12 @@
 
     docker exec -i -t container-name /bin/bash
 
+## EXPOSE vs -p
+
+`EXPOSE` a port, to access from **inside** other Docker containers.
+
+`-p` a port, to access from **anywhere**. This does an implicit `EXPOSE`.
+
 ## Log monitoring
 
     docker logs container-name
