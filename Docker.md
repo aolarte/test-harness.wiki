@@ -32,7 +32,7 @@ Windows:
 To clean up
 
     docker stop nginx-test
-    docker stop nginx-test
+    docker rm nginx-test
 
 ## Run full Ubuntu
 
