@@ -1,5 +1,11 @@
 ## Bash
 
+### Logger
+
+Send message to syslog
+
+    logger Test Message
+
 ### Multi line variables
 
     read -r -d '' MY_VAR << EOM
