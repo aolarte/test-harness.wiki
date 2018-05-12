@@ -4,10 +4,10 @@ Create environment
 
     virtualenv myenv
 
-Active environment
+Active environment (in env's `bin` directory)
 
     source activate
 
 Deactivate environment 
 
-   deactivate
+    deactivate
