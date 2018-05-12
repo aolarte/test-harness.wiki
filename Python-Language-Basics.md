@@ -1,9 +1,13 @@
 # Virtual Environments
 
+Create environment
+
+    virtualenv myenv
+
 Active environment
 
-    source activate myenv
+    source activate
 
 Deactivate environment 
 
-    source deactivate
+   deactivate
