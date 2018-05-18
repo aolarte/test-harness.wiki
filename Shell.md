@@ -14,6 +14,13 @@ Send message to syslog
     Line x
     EOM
 
+### Multi line files
+
+    cat > init_spinnaker.sh << EOM
+    Line 1
+    Line 2      
+    EOM
+
 ### Pipes
 
     mkfifo my_pipe
