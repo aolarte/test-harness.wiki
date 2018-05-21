@@ -75,6 +75,13 @@ To show the size of all sub directories of a specific directory
 Find large files
 
     find /wwwroot -type f -size +200000k -exec ls -lh {} \;
+## Grep
+
+Find non ascii-chars
+
+    grep -P -n "[\x80-\xFF]" -R *
+
+In Mac, use `ggrep` from homebrew
 
 ## Networking
 
