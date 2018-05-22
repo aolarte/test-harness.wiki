@@ -60,3 +60,7 @@ Run a request using `curl`:
     curl -XPOST -T request.json \
       -H"Authorization: Bearer $(gcloud config config-helper --format='value(credential.access_token)')" \
       https://cloudbuild.googleapis.com/v1/projects/$YOUR_PROJECT_ID/triggers
+
+# GCP Limits
+
+* 2 Gbits/second (Gbps) per core (theoretical maximum of 16 Gbps). 1 Gbps minimum. Shared by network/disk.
