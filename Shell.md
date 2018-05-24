@@ -6,7 +6,7 @@ Send message to syslog
 
     logger Test Message
 
-### Multi line variables
+### Multi line variables (heredoc)
 
     read -r -d '' MY_VAR << EOM
     Line 1
@@ -14,7 +14,9 @@ Send message to syslog
     Line x
     EOM
 
-### Multi line files
+If the delimiter is quotes (`"EOM"`) on the first line. No variable substitution will happen.
+
+### Multi line files (heredoc)
 
     cat > init_spinnaker.sh << EOM
     Line 1
