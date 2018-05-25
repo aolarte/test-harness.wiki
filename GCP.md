@@ -1,3 +1,9 @@
+# gcloud
+
+##Setup default application credentials
+
+    gcloud auth application-default login
+
 # GCE
 
 **SSH port forwarding**
