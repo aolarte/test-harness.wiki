@@ -1,6 +1,6 @@
 # gcloud
 
-##Setup default application credentials
+## Setup default application credentials
 
     gcloud auth application-default login
 
