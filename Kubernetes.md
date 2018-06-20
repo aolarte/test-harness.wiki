@@ -42,3 +42,9 @@ Create a simple load balancer
 To delete it:
 
     kubectl delete service nginx-lb
+
+## Namespaces
+
+*List*
+
+    kubectl get namespaces
