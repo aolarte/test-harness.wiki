@@ -48,3 +48,10 @@ To delete it:
 *List*
 
     kubectl get namespaces
+
+## Shell
+
+Multiple containers in pod
+
+    kubectl get pods
+    kubectl exec -it POD_NAME -c CONTAINER_NAME -- /bin/bash 
