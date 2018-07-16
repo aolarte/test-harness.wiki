@@ -37,6 +37,11 @@ Assign the result to a variable:
 
     METADATA_VALUE=`curl -s "http://metadata.google.internal/computeMetadata/v1/instance/attributes/key-name"  -H "Metadata-Flavor: Google"`
 
+Get internal IP of instance:
+
+    INTERNAL_IP=$(curl -s -H "Metadata-Flavor: Google" \
+      http://metadata.google.internal/computeMetadata/v1/instance/network-interfaces/0/ip)
+
 **Project**
 
     gcloud compute project-info add-metadata --metadata key=value
