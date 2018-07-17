@@ -8,6 +8,7 @@
 * [Reference Links](Links)
 * [HTTP Security](HTTP-Security)
 * [Security](Security)
+* [Releases](Releases)
 
 ## Devtools
 
