@@ -1,4 +1,4 @@
-##Dark Launch
+## Dark Launch
 
 1. Setup a load balancer to send all data to *new* and *legacy* system.
 2. Compare output of *new* and *legacy* systems.
