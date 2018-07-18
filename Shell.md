@@ -23,6 +23,13 @@ If the delimiter is quotes (`"EOM"`) on the first line. No variable substitution
     Line 2      
     EOM
 
+### Multi line files (heredoc) with sudo
+
+    cat << EOM | sudo tee init_spinnaker.sh
+    Line 1
+    Line 2      
+    EOM
+
 ### Pipes
 
     mkfifo my_pipe
