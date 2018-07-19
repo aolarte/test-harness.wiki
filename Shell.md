@@ -157,7 +157,9 @@ Use a particular name server:
 
 ## SSH
 
-  ssh host -L 91521:destintaion:1521
+Tunnel:
+
+   ssh host -L 91521:destintaion:1521
 
 ## TAR 
 
