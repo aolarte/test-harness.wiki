@@ -76,3 +76,5 @@ Run a request using `curl`:
 # GCP Limits
 
 * 2 Gbits/second (Gbps) per core (theoretical maximum of 16 Gbps). 1 Gbps minimum. Shared by network/disk.
+
+* 25 peering per network. 15,500 instances total. [https://cloud.google.com/vpc/docs/using-vpc-peering#limits](Limits)
