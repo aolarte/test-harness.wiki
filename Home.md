@@ -44,6 +44,7 @@
 * [AWS](AWS)
 * [Docker](Docker)
 * [GCP](GCP)
+* [GCP Products](GCP-Products)
 * [GCP Deployment Manager](GCP-Deployment-Manager)
 * [Kubernetes](Kubernetes)
 * [RabbitMQ](RabbitMQ)
