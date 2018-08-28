@@ -10,6 +10,12 @@
 * [Security](Security)
 * [Releases](Releases)
 
+## GCP
+
+* [GCP Commands](GCP)
+* [GCP Products](GCP-Products)
+* [GCP Deployment Manager](GCP-Deployment-Manager)
+
 ## Devtools
 
 * [Jenkins](jenkins)
@@ -43,9 +49,6 @@
 
 * [AWS](AWS)
 * [Docker](Docker)
-* [GCP](GCP)
-* [GCP Products](GCP-Products)
-* [GCP Deployment Manager](GCP-Deployment-Manager)
 * [Kubernetes](Kubernetes)
 * [RabbitMQ](RabbitMQ)
 * [Shell](shell)
