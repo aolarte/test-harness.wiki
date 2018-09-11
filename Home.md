@@ -53,4 +53,5 @@
 * [RabbitMQ](RabbitMQ)
 * [Shell](shell)
 * [Systemd](systemd)
+* [Terraform](terraform)
 
