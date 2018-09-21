@@ -6,6 +6,13 @@
 
 # GCE
 
+**Scopes**
+
+    gcloud beta compute instances set-scopes INSTANCE --zone=us-central1-f  --scopes=https://www.googleapis.com/auth/gerritcodereview,storage-ro,default
+
+    gcloud  compute instances describe INSTANCE --zone=us-central1-f 
+
+
 **SSH port forwarding**
 
     gcloud compute --project "project-name" ssh --zone "us-central1-c" --ssh-flag="-L" --ssh-flag="5005:localhost:5005" "instance-name"
