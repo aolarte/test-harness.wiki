@@ -49,9 +49,15 @@ To delete it:
 
     kubectl get namespaces
 
+## Port forwarding
+
+    kubectl -n NAMESPACE get pod 
+    kubectl -n NAMESPACE port-forward POD_NAME 9090:9090 &
+
+
 ## Shell
 
-Multiple containers in pod
+*Multiple containers in pod*
 
     kubectl get pods
     kubectl exec -it POD_NAME -c CONTAINER_NAME -- /bin/bash 
