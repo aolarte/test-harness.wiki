@@ -1,5 +1,9 @@
 # gcloud
 
+## Get config info 
+
+    gcloud config list
+
 ## Setup default application credentials
 
     gcloud auth application-default login
