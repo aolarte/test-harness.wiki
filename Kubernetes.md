@@ -57,11 +57,16 @@ To delete it:
 
 ## Shell
 
-*Describe pods to get debug info
+*Describe pods to get debug info*
 
     kubectl describe pods
 
-*Multiple containers in pod*
+*Shell into pod*
+
+    kubectl exec -it POD_NAME -- /bin/bash
+
+
+*Shell into pod w/multiple containers*
 
     kubectl get pods
     kubectl exec -it POD_NAME -c CONTAINER_NAME -- /bin/bash 
