@@ -57,6 +57,10 @@ To delete it:
 
 ## Shell
 
+*Describe pods to get debug info
+
+    kubectl describe pods
+
 *Multiple containers in pod*
 
     kubectl get pods
