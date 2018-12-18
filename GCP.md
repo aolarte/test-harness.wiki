@@ -8,6 +8,10 @@
 
     gcloud auth application-default login
 
+## Use service account
+
+    gcloud auth activate-service-account --project=someproject --key-file=sa.json
+
 # GCE
 
 **Scopes**
