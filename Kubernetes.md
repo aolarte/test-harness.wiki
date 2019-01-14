@@ -1,3 +1,8 @@
+## Contexts
+
+    kubectl config get-contexts
+    kubectl config current-context
+
 ## Delete
 
     kubectl delete service SERVICE_NAME
