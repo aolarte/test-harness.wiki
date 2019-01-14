@@ -49,6 +49,14 @@ To delete it:
 
     kubectl get namespaces
 
+*Set default Namespace*
+
+    kubectl config set-context my-context --namespace=demo
+
+*Remove default Namespace*
+
+    kubectl config set-context my-context --namespace=
+
 ## Port forwarding
 
     kubectl -n NAMESPACE get pod 
