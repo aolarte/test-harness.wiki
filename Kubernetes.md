@@ -16,6 +16,10 @@ To get credentials for `kubectl` to work
 
     gcloud container clusters get-credentials example-cluster
 
+## Label
+
+    kubectl label pods my-pod new-label=awesome
+
 ## Load Balancer
 
 Create a simple load balancer
