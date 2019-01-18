@@ -50,6 +50,7 @@
 * [AWS](AWS)
 * [Docker](Docker)
 * [Kubernetes](Kubernetes)
+* [Istio](Istio)
 * [RabbitMQ](RabbitMQ)
 * [Shell](shell)
 * [Systemd](systemd)
