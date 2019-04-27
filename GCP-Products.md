@@ -1,5 +1,5 @@
 
-* IAM Conflict accounts:
+# IAM Conflict accounts
 
 What are they?
 A consumer user already using an email address that you would like to provision as an organization-managed user
@@ -15,5 +15,10 @@ For accounts that should become organization-managed, request the user to join t
 
 Once an email address has been provisioned as a user, group, or alias in the Cloud Identity admin console, any consumer user using the same address will be "evicted" and will be prompted to select a new email address for their consumer identity.
 
+# Internal LB
 
-* [Cloud Armor](https://cloud.google.com/armor/): DDoS / Rules / etc.
+A node in the IG for an LB **can't** access the LB if it's unhealthy. Removing the instance from the IG allows it to access the ILB.
+
+# Cloud Armor
+
+[Cloud Armor](https://cloud.google.com/armor/): DDoS / Rules / etc.
