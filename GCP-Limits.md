@@ -12,4 +12,5 @@
   * [Ineligible resources](https://cloud.google.com/vpc/docs/shared-vpc#ineligible_resources)
     * App Engine Flexible
   * [Serverless VPC Access](https://cloud.google.com/vpc/docs/configure-serverless-vpc-access)
- 
+  * [Cloud Filestore](https://cloud.google.com/filestore/docs/architecture#networking) **Seems like it can work as long as both Filestore and VM are in same project**
+  
