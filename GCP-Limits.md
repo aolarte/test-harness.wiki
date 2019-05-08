@@ -15,3 +15,7 @@
   * [Cloud Filestore](https://cloud.google.com/filestore/docs/architecture#networking) **Seems like it can work as long as both Filestore and VM are in same project**
   * [Cloud Memorystore](https://cloud.google.com/memorystore/docs/redis/networking#limited_and_unsupported_networks) **Must be deployed in host project**
   
+## Cloud Router
+
+* [Quotas & Limits](https://cloud.google.com/router/quotas)
+  * Unique destinations for learned routes (same region **or** different regions): 100 
