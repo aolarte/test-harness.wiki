@@ -74,16 +74,32 @@ To delete it:
 
 ## Shell
 
-*Describe pods to get debug info*
+### Describe pods to get debug info
 
     kubectl describe pods
 
-*Shell into pod*
+### Shell into pod
 
     kubectl exec -it POD_NAME -- /bin/bash
 
 
-*Shell into pod w/multiple containers*
+### Shell into pod w/multiple containers
 
     kubectl get pods
     kubectl exec -it POD_NAME -c CONTAINER_NAME -- /bin/bash 
+
+### Start interactive pod with bash
+
+In this case `bash` will be passed as an argument to the entry point.
+
+    kubectl run my-shell --rm -i --tty --image ubuntu -- bash
+
+How I make curl work directly ?
+
+    kubectl run my-shell --rm -i --tty --image byrnedo/alpine-curl -- http://web1-service.gw.svc.cluster.local/
+
+### Start interactive pod with a custom command bash
+
+In this case we will ignore the image's entry point, and use `/bin/sh` as the entry point.
+
+    kubectl run my-shell --rm -i --tty --command --image byrnedo/alpine-curl -- /bin/sh 
