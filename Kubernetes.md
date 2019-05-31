@@ -103,3 +103,23 @@ How I make curl work directly ?
 In this case we will ignore the image's entry point, and use `/bin/sh` as the entry point.
 
     kubectl run my-shell --rm -i --tty --command --image byrnedo/alpine-curl -- /bin/sh 
+
+## Resources
+
+### List all resources
+
+    kubectl api-resources -o wide
+
+The output will look like:
+
+
+    NAME                              SHORTNAMES   APIGROUP                       NAMESPACED   KIND                             VERBS
+    bindings                                                                      true         Binding                          [create]
+    componentstatuses                 cs                                          false        ComponentStatus                  [get list]
+    serviceentries                                 networking.istio.io            true         ServiceEntry                     [delete deletecollection get list patch create update watch]
+    virtualservices                                networking.istio.io            true         VirtualService                   [delete deletecollection get list patch create update watch]
+
+To use the resources:
+
+    kubectl get <NAME or SHORTNAME>.<APIGROUP>
+    kubectl get serviceentries.networking.istio.io
