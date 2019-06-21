@@ -1,3 +1,10 @@
+# Resources
+
+## Folders
+
+* [Four levels maximum](https://cloud.google.com/resource-manager/docs/creating-managing-folders#before_you_begin)
+  * Two level recommended
+
 # Networking
 
 * [VPC Resource Quotas](https://cloud.google.com/vpc/docs/quota)
