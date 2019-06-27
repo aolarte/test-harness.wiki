@@ -52,6 +52,16 @@ To delete it:
 
     kubectl delete service nginx-lb
 
+## JSONPath
+
+Display any `HostPort` for all containers in all pods.
+
+    kubectl get pods --all-namespaces \
+      -o=jsonpath='{range .items[*]}Pod {.metadata.name}:{range .spec.containers[*]}  Container {.name}:{range .ports[*]}    HostPort {.hostPort}:{end}:{end}:{end}:' \
+      |  tr ":" "\n"
+
+This uses `tr` to convert `:` to `\n`.
+
 ## Namespaces
 
 *List*
