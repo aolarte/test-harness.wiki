@@ -100,13 +100,13 @@ This uses `tr` to convert `:` to `\n`.
 
 ### Start interactive pod with bash
 
-In this case `bash` will be passed as an argument to the entry point.
-
-    kubectl run my-shell --rm -i --tty --image ubuntu -- bash
-
 With `busybox`:
 
     kubectl run -i --tty --rm debug --image=busybox --restart=Never -- sh
+
+With an Ubuntu image:
+
+    kubectl run -i --tty --rm debug --image=ubuntu --restart=Never -- bash
 
 How I make curl work directly ?
 
@@ -117,6 +117,10 @@ How I make curl work directly ?
 In this case we will ignore the image's entry point, and use `/bin/sh` as the entry point.
 
     kubectl run my-shell --rm -i --tty --command --image byrnedo/alpine-curl -- /bin/sh 
+
+With `ssh` client:
+
+    kubectl run -i --tty --rm debug --image=kroniak/ssh-client --restart=Never -- bash
 
 ## Resources
 
