@@ -104,6 +104,10 @@ In this case `bash` will be passed as an argument to the entry point.
 
     kubectl run my-shell --rm -i --tty --image ubuntu -- bash
 
+With `busybox`:
+
+    kubectl run -i --tty --rm debug --image=busybox --restart=Never -- sh
+
 How I make curl work directly ?
 
     kubectl run my-shell --rm -i --tty --image byrnedo/alpine-curl -- http://web1-service.gw.svc.cluster.local/
