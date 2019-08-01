@@ -25,3 +25,9 @@ Run script
     def jdkInst = new hudson.model.JDK("jdk8", "/path/to/jdk")
     jdkDesc.setInstallations( jdkInst )
     jdkDesc.save()
+
+
+# Kubernetes slaves
+
+* `JENKINS_URL` should point to UI URL: `http://jenkins.operations:8080`
+* `JENKINS_TUNNEL` should point to the JNLP host/port: `jenkins-agent.operations:50000` (Ensure JNLP is using a fixed port). 
