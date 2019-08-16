@@ -1,5 +1,12 @@
 # gcloud
 
+## Manage configurations
+
+    gcloud config configurations activate ACCOUNT
+    gcloud config configurations list
+    gcloud config list
+
+
 ## Get config info 
 
     gcloud config list
