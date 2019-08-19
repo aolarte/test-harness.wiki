@@ -22,6 +22,14 @@
   * [Cloud Filestore](https://cloud.google.com/filestore/docs/architecture#networking) **Seems like it can work as long as both Filestore and VM are in same project**
   * [Cloud Memorystore](https://cloud.google.com/memorystore/docs/redis/networking#limited_and_unsupported_networks) **Must be deployed in host project**
   
+## GCE
+
+* 2 Gbits/second (Gbps) per core (theoretical maximum of 16 Gbps on **8 core** machine). 1 Gbps minimum. Shared by network/disk.
+
+* 25 peering per network. 15,500 instances total. [vpc peering limits](https://cloud.google.com/vpc/docs/using-vpc-peering#limits)
+
+* 100 Max Shared VPC service projects. [shared vpc limits](https://cloud.google.com/vpc/docs/shared-vpc#quota)
+
 ## Cloud Router
 
 * [Quotas & Limits](https://cloud.google.com/router/quotas)
