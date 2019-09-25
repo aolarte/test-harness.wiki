@@ -3,12 +3,13 @@
     kubectl config get-contexts
     kubectl config current-context
 
-## Delete
+## Troubleshoot Services
 
-    kubectl delete service SERVICE_NAME
+[Debug Services](https://kubernetes.io/docs/tasks/debug-application-cluster/debug-service/)
 
-    kubectl delete ReplicaSet REPLICA_SET_NAME
+Are there endpoints matching the service:
 
+    kubectl get endpoints hostnames
 
 ## GKE
 
