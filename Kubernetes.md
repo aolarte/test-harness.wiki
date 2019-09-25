@@ -123,6 +123,10 @@ With `ssh` client:
 
     kubectl run -i --tty --rm debug --image=kroniak/ssh-client --restart=Never -- bash
 
+### Start with network utils
+
+    kubectl run --namespace ns my-shell --rm -i --tty --image amouat/network-utils -- bash
+
 ## Resources
 
 ### List all resources
