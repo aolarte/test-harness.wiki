@@ -8,7 +8,11 @@
 * [Reference Links](Links)
 * [HTTP Security](HTTP-Security)
 * [Security](Security)
+
+## DevOps / SRE
+
 * [Releases](Releases)
+* [SLIs/SLOs](SLIs-SLOs)
 
 ## GCP
 
