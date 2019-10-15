@@ -11,6 +11,10 @@
 
     gcloud config list
 
+## Set project
+
+    gcloud config set core/project project_name
+
 ## Setup default application credentials
 
     gcloud auth application-default login
