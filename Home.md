@@ -54,6 +54,7 @@
 
 * [AWS](AWS)
 * [Docker](Docker)
+* [Helm](Helm)
 * [Kubernetes](Kubernetes)
 * [Istio](Istio)
 * [RabbitMQ](RabbitMQ)
