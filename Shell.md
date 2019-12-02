@@ -50,7 +50,7 @@ Where `-d` is the separator:
 * Split Vertically: `Ctrl` + `b` + `%`
 * Move to panel: `Ctrl` + `b` + arrow
 * Synchronize all panes: `Ctrl` + `b` `:setw synchronize-panes [on|off]`
-* Detach Session: `Ctrl` + `d`
+* Detach Session: `Ctrl` + `b` + `d`
 * Reattach Session: `tmux attach -t 0`
 * List Sessions: `tmux ls`
 * New Window: `Ctrl` + `b` + `c`
