@@ -79,9 +79,11 @@ This uses `tr` to convert `:` to `\n`.
 
 ## Port forwarding
 
-    kubectl -n NAMESPACE get pod 
     kubectl -n NAMESPACE port-forward POD_NAME 9090:9090 &
 
+or
+
+    kubectl -n NAMESPACE port-forward svc/SERVICE_NAME 9090:9090 &
 
 ## Shell
 
