@@ -148,3 +148,11 @@ To use the resources:
 
     kubectl get <NAME or SHORTNAME>.<APIGROUP>
     kubectl get serviceentries.networking.istio.io
+
+## Kubectl in a Pod
+
+```
+kubectl create sa viewer
+kubectl create clusterrolebinding viewer --clusterrole=view --serviceaccount=default:viewer
+kubectl run -i --tty --rm debug --image=bitnami/kubectl --restart=Never --serviceaccount='viewer' -- get pods --all-namespaces
+```
