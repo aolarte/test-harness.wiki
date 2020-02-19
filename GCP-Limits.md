@@ -13,6 +13,13 @@
   * Per network
   * VPC Network Peering limits
 
+* Latency:
+  * Locations within regions tend to have round-trip network latencies of <1ms in the 95th percentile.
+  * [Best practices for Compute Engine regions selection](https://cloud.google.com/solutions/best-practices-compute-engine-region-selection)
+  * [GCP Ping](http://www.gcping.com/) Browser to GCP region test.
+  * [GCP Inter-Region Latency](http://www.gcloudping.com/) GCP region to region test.
+  * [Google Cloud Latency between Regions](https://geekflare.com/google-cloud-latency/).
+
 ## Shared VPC
 
 * Ineligible resources
