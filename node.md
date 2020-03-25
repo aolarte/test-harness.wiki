@@ -30,3 +30,17 @@ Running script:
 Running script with parameter:
 
     npm run code-format -- --fix
+
+## Export / Import 
+
+### Exporting routes from a directory
+
+    const glob = require('glob')
+    const Router = require('express').Router
+    module.exports = () => glob
+        .sync('**/*.js', { cwd: `${__dirname}/` })
+        .map(filename => require(`./${filename}`))
+        .filter(router => Object.getPrototypeOf(router) == Router)
+        .reduce((rootRouter, router) => rootRouter.use(router), Router({ mergeParams: true }))
+
+[Source](https://medium.com/@carlos.illobre/nodejs-express-how-to-organize-your-routes-in-very-big-applications-and-why-controllers-are-evil-e202eea497f4)
