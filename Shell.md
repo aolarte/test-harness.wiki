@@ -148,3 +148,12 @@ Extract single file
 
     tar -x ./filename/to/extract -f tarfile.tar
 
+## Zsh
+
+To show path in prompt:
+
+    export PS1="[%~]$ "
+
+To update terminal title in macOS:
+
+    source /etc/zshrc_Apple_Terminal
