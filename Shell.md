@@ -150,6 +150,8 @@ Extract single file
 
 ## Zsh
 
+Config is in `~/.zshrc`
+
 To show path in prompt:
 
     export PS1="[%~]$ "
