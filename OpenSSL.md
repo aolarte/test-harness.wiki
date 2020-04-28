@@ -2,11 +2,12 @@
 
 ## Create a self-signed cert
 
-    # Create the private key
+* Create the private key
+* Create the CSR
+* Create the certificate
+
     openssl genrsa -out my-cert.key 2048
-    # Create the CSR
     openssl req -new -key my-cert.key -out my-cert.csr -subj "/CN=first-domain"
-    # Create the certificate
     openssl x509 -req -days 365 -in my-cert.csr -signkey my-cert.key -out my-cert.crt
 
 
