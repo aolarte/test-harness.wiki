@@ -1,5 +1,16 @@
 # OpenSSL
 
+## Create a self-signed cert
+
+    # Create the private key
+    openssl genrsa -out my-cert.key 2048
+    # Create the CSR
+    openssl req -new -key my-cert.key -out my-cert.csr -subj "/CN=first-domain"
+    # Create the certificate
+    openssl x509 -req -days 365 -in my-cert.csr -signkey my-cert.key -out my-cert.crt
+
+
+
 ## Get certificate from SSL port 
     
     openssl s_client -connect mysite.com:443 -showcerts
