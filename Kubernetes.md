@@ -3,6 +3,14 @@
     kubectl config get-contexts
     kubectl config current-context
 
+*Set default Namespace*
+
+    kubectl config set-context my-context --namespace=demo
+
+*Remove default Namespace*
+
+    kubectl config set-context my-context --namespace=
+
 ## Troubleshoot Services
 
 [Debug Services](https://kubernetes.io/docs/tasks/debug-application-cluster/debug-service/)
@@ -16,6 +24,15 @@ Are there endpoints matching the service:
 To get credentials for `kubectl` to work
 
     gcloud container clusters get-credentials example-cluster
+
+## Ingress NGINX
+
+### Debug
+
+To show the running config:
+
+    kubectl exec -it `kubectl get pods -o custom-columns=name:metadata.name  | grep nginx-ingress-controller` -- cat /etc/nginx/nginx.conf 
+
 
 ## Label
 
@@ -62,20 +79,6 @@ Display any `HostPort` for all containers in all pods.
       |  tr ":" "\n"
 
 This uses `tr` to convert `:` to `\n`.
-
-## Namespaces
-
-*List*
-
-    kubectl get namespaces
-
-*Set default Namespace*
-
-    kubectl config set-context my-context --namespace=demo
-
-*Remove default Namespace*
-
-    kubectl config set-context my-context --namespace=
 
 ## Port forwarding
 
