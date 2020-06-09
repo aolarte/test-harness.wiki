@@ -31,11 +31,13 @@
   
 ## GCE
 
-* 2 Gbits/second (Gbps) per core (theoretical maximum of 16 Gbps on **8 core** machine). 1 Gbps minimum. Shared by network/disk.
+* 2 Gbits/second (Gbps) per core . 1 Gbps minimum. Shared by network/disk. [Network Egress](https://cloud.google.com/compute/docs/machine-types#network_bandwidth)
+  * Theoretical maximum of 16 Gbps on **8 core** machine
+  * Theoretical maximum of 32 Gbps on **16 core** machines with Skylake + processors
 
-* 25 peering per network. 15,500 instances total. [vpc peering limits](https://cloud.google.com/vpc/docs/using-vpc-peering#limits)
+* 25 peering per network. 15,500 instances total. [VPC peering limits](https://cloud.google.com/vpc/docs/using-vpc-peering#limits)
 
-* 100 Max Shared VPC service projects. [shared vpc limits](https://cloud.google.com/vpc/docs/shared-vpc#quota)
+* 100 Max Shared VPC service projects. [Shared VPC limits](https://cloud.google.com/vpc/docs/shared-vpc#quota)
 
 ## Cloud Router
 
