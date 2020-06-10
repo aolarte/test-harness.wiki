@@ -16,7 +16,7 @@
 
 ## GCP
 
-* [GCP Commands](GCP)
+* [GCP / gcloud Commands](GCP)
 * [GCP Products](GCP-Products)
 * [GCP Deployment Manager](GCP-Deployment-Manager)
 * [GCP Limits](GCP-Limits)
