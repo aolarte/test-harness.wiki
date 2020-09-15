@@ -12,3 +12,15 @@ Three channels: [source](https://cloud.google.com/kubernetes-engine/docs/concept
 * Rapid: Several weeks after upstream open source GA
 * Regular (**default**): 2-3 months after releasing in Rapid
 * Stable: 2-3 months after releasing in Regular.
+
+## Workload Identity
+
+To test:
+
+    kubectl run -it \
+      --image google/cloud-sdk:slim \
+      --serviceaccount SERVICE-ACCOUNT \
+      --namespace NAMESPACE \
+      workload-identity-test
+
+Then run: `gcloud auth list`
