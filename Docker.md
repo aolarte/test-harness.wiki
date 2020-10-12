@@ -39,3 +39,8 @@ To clean up
     docker run --name bash ubuntu-upstart:14.04 /sbin/init
     docker exec -i -t bash /bin/bash
     
+## Interactive
+
+    docker run --rm -it <image> /bin/bash
+
+    docker run --rm -it  -v ~/ws/:/data --entrypoint /bin/bash <image>
