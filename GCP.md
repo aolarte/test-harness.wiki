@@ -28,6 +28,12 @@
 
     gcloud auth activate-service-account --project=someproject --key-file=sa.json
 
+# Cloud Build
+
+To shell into a Cloud Build container locally:
+
+    docker run -it --entrypoint /bin/sh --rm -v ~/my_data:/data gcr.io/cloud-builders/git
+
 # GCE
 
 **Scopes**
