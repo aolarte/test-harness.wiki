@@ -11,6 +11,10 @@
 
     kubectl config set-context my-context --namespace=
 
+*Delete all contexts*
+
+    kubectl config get-contexts -o=name | xargs -n 1 kubectl config delete-context
+
 ## Troubleshoot Services
 
 [Debug Services](https://kubernetes.io/docs/tasks/debug-application-cluster/debug-service/)
