@@ -102,6 +102,9 @@ or
 
     kubectl exec -it POD_NAME -- /bin/bash
 
+### Shell into pod by deployment name
+
+    kubectl exec -it deploy/DEPLOYMENT_NAME -- /bin/bash
 
 ### Shell into pod w/multiple containers
 
