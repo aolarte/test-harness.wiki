@@ -40,3 +40,9 @@ Using ```executable``` will NOT search the path.
     mvn -N io.takari:maven:wrapper
 
 Source https://github.com/takari/maven-wrapper
+
+## Dependency Tree
+
+Display the full dependency tree:
+
+    mvn dependency:tree
