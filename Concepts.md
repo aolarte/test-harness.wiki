@@ -63,3 +63,6 @@ Criteria that can be used to judge the operation of a system, rather than specif
 * **Extensibility** is the ability to add functionality or modify existing functionality without impacting existing functionality. Decomposing a system into separate tiers may make extensibility on any layer easier.
 * **Manageability** is the ability to ensure the quality of service as it runs: monitoring activity, reconfiguring, deploying and undeploying. Separating concerns into different tiers may make manageability of a given tier easier, or management of the whole system more difficult.
 * **Security** involves protecting the system from being compromised. It includes concerns of confidentiality and data integrity, but also relates to Denial of Service attacks.
+* **Usability**
+* **Legal and IP**
+* **Esthetics**
