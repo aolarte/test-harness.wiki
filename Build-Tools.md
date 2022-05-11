@@ -46,3 +46,10 @@ Source https://github.com/takari/maven-wrapper
 Display the full dependency tree:
 
     mvn dependency:tree
+
+# Skaffold
+
+Running against GCR:
+
+    skaffold dev --default-repo gcr.io/<PROJECT_ID>
+    skaffold dev --default-repo gcr.io/<PROJECT_ID>/<DIRECTORY>
