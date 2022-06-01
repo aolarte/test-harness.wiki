@@ -111,7 +111,7 @@ Add to `~/.ssh/config`:
 
 Then simply ssh into it:
 
-    `ssh SSH_HOSTNAME`
+    ssh SSH_HOSTNAME
 
 
 # GCS
