@@ -92,6 +92,26 @@ To list backend services, use `--uri` which will show if it's global or regional
 
    gcloud compute backend-services list --uri
 
+## SSH using IAP
+
+Run `gcloud compute config-ssh` to setup these files under `~/.ssh`:
+
+* config
+* google_compute_engine
+* google_compute_engine.ppk
+* google_compute_engine.pub
+
+Add to `~/.ssh/config`:
+
+    Host SSH_HOSTNAME
+        IdentityFile ~/.ssh/google_compute_engine
+        User USERNAME
+        HostName GCP_HOSTNAME
+        ProxyCommand gcloud compute start-iap-tunnel %h 22 --listen-on-stdin --zone GCP_ZONE
+
+Then simply ssh into it:
+
+    `ssh SSH_HOSTNAME`
 
 
 # GCS
