@@ -148,6 +148,12 @@ Extract single file
 
     tar -x ./filename/to/extract -f tarfile.tar
 
+## xargs
+
+To execute a command with an argument line by line. This will run `command` with an argument of each line from result of `awk`.
+
+    grep "409" error.log | awk '{print $9}' | xargs -L 1 command
+
 ## Zsh
 
 Config is in `~/.zshrc`
