@@ -4,11 +4,9 @@ Create environment
 
     python -m venv venv
 
-    virtualenv myenv
-
 or
 
-    virtualenv .
+    virtualenv venv
 
 Active environment (in env's `bin` directory)
 
