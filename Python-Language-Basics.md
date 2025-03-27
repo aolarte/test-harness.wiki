@@ -2,6 +2,8 @@
 
 Create environment
 
+    python -m venv venv
+
     virtualenv myenv
 
 or
@@ -10,7 +12,11 @@ or
 
 Active environment (in env's `bin` directory)
 
-    source activate
+    source venv/bin/activate
+
+In Windows (PowerShell)
+
+    venv\Scripts\Activate.ps1
 
 Deactivate environment 
 
